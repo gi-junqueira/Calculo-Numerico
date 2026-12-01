@@ -81,6 +81,7 @@ jupyter notebook
 O notebook do Módulo 01 usa a biblioteca **Manim** para a animação; no Colab, a primeira célula instala tudo.
 </details>
 
+
 ## 📖 Referências
 
 * ALVES, F. J. C.; PEREIRA, C. C. M. **Cálculo Numérico com Python no Google Colaboratory**. Belém: UEPA, 2023. ISBN 978-65-84998-59-9. [PDF gratuito](https://educapes.capes.gov.br/bitstream/capes/741433/1/Livro%20C%c3%a1lculo%20Num%c3%a9rico%20com%20Python%20Google%20Colab%20F%c3%a1bio%20e%20Cinthia.pdf). *(base do Módulo 06)*
