@@ -95,3 +95,4 @@ Trabalhos da disciplina de **Cálculo Numérico**, feitos por:
 * **Giovanna Maria de Siqueira Junqueira** (RA 185218)
 * **Leonardo Tomasela Leal** (RA 170291): Atividade 01, Atividade 02 e Sistemas Lineares
 * **Guilherme Miguel Spyrides Leite Ferro** (RA 176466): Atividade 02 e Sistemas Lineares
+
