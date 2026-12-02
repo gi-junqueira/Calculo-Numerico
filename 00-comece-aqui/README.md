@@ -24,7 +24,7 @@ As três perguntas que aparecem em todos os módulos:
 ## O que você precisa saber antes
 
 * Cálculo I (derivadas, séries de Taylor) e um pouco de Álgebra Linear (matrizes).
-* Python básico. Não sabe? Comece pela [**cola de Python**](../06-python-na-literatura/cola_python.md) do Módulo 06.
+* Python básico. Não sabe? Comece pela [**cola de Python**](../09-python-na-literatura/cola_python.md) do Módulo 09.
 
 ## 🧩 Desafio de aquecimento
 

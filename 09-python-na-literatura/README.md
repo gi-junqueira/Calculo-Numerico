@@ -1,6 +1,6 @@
-# 📚 Módulo 06 · Cálculo numérico na literatura: da folha ao livro
+# 📚 Módulo 09 · Cálculo numérico na literatura: da folha ao livro
 
-[⬅ Interpolação](../05-interpolacao/README.md) · [🏠 Início](../README.md)
+[⬅ Integração numérica](../08-integracao-numerica/README.md) · [🏠 Início](../README.md)
 
 Este módulo junta duas coisas:
 
@@ -27,7 +27,7 @@ Este módulo junta duas coisas:
 |---|---|---|
 | [cola_python.md](cola_python.md) | a folha digitada: funções embutidas, listas, arquivos, pandas e `math`, com notas ✏️ | — |
 | [folha_original.pdf](folha_original.pdf) | a folha escrita à mão (original) | — |
-| [da_folha_ao_livro.ipynb](da_folha_ao_livro.ipynb) | aquecimento com a **série de Taylor** de $e^x$, **Bisseção** e **Jacobi** do livro, salvando resultados em arquivo e um 🏆 **placar** de quantas funções da folha foram usadas | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gi-junqueira/Calculo-Numerico/blob/main/06-python-na-literatura/da_folha_ao_livro.ipynb) |
+| [da_folha_ao_livro.ipynb](da_folha_ao_livro.ipynb) | aquecimento com a **série de Taylor** de $e^x$, **Bisseção** e **Jacobi** do livro, salvando resultados em arquivo e um 🏆 **placar** de quantas funções da folha foram usadas | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gi-junqueira/Calculo-Numerico/blob/main/09-python-na-literatura/da_folha_ao_livro.ipynb) |
 
 ## 💡 A grande sacada
 
@@ -72,7 +72,7 @@ O livro também cita outros critérios de parada: $\lvert f(x_n)\rvert \le E$ e 
 | **Licença** | Creative Commons CC-BY-SA 3.0 (pode ser copiado e adaptado citando a fonte) |
 | **Acesso** | gratuito, [versão online](https://www.ufrgs.br/reamat/CalculoNumerico/livro-py/main.html) |
 
-**Do que trata:** é um curso completo de introdução ao cálculo numérico para matemática, física e engenharias, com foco em formular o problema, implementar no computador e interpretar o resultado. É mais teórico e mais extenso que o livro da UEPA. Tem capítulos sobre aritmética de máquina e **cancelamento catastrófico** (ligado ao Módulo 01), **fatoração LU** e **métodos iterativos** (Módulos 03 e 04) e **interpolação** de Newton e Lagrange (Módulo 05).
+**Do que trata:** é um curso completo de introdução ao cálculo numérico para matemática, física e engenharias, com foco em formular o problema, implementar no computador e interpretar o resultado. É mais teórico e mais extenso que o livro da UEPA. Tem capítulos sobre aritmética de máquina e **cancelamento catastrófico** (ligado ao Módulo 01), **fatoração LU** e **métodos iterativos** (Módulos 05 e 06) e **interpolação** de Newton e Lagrange (Módulo 07).
 
 **Destaque:** o **Apêndice A, "Rápida introdução ao Python"**, é um bom complemento à cola deste módulo.
 
@@ -87,7 +87,7 @@ O livro também cita outros critérios de parada: $\lvert f(x_n)\rvert \le E$ e 
 | **Editora** | Academic Press (Elsevier), 2020, 480 páginas |
 | **ISBN** | 978-0-12-819549-9 |
 
-**Do que trata:** a Parte 1 ensina programação em Python do zero (variáveis, funções, laços, objetos) e a Parte 2 traz os métodos numéricos: sistemas lineares, raízes (Newton-Raphson), derivação e integração numérica (trapézio, Simpson) e equações diferenciais (Runge-Kutta). Todo o código vem em notebooks Jupyter. É uma boa continuação para quem terminar esta trilha e quiser ver **integração e EDOs**, que não aparecem aqui.
+**Do que trata:** a Parte 1 ensina programação em Python do zero (variáveis, funções, laços, objetos) e a Parte 2 traz os métodos numéricos: sistemas lineares, raízes (Newton-Raphson), derivação e integração numérica (trapézio, Simpson) e equações diferenciais (Runge-Kutta). Todo o código vem em notebooks Jupyter. É uma boa continuação para quem terminar esta trilha e quiser se aprofundar em **integração numérica** (Módulo 08) e ver **equações diferenciais (EDOs)**, que não aparecem aqui.
 
 ### Como citar (ABNT)
 

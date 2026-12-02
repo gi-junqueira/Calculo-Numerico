@@ -1,6 +1,6 @@
 # 📝 Cola de Python: minha folha, passada a limpo
 
-[⬅ voltar para o Módulo 06](README.md) · [📄 folha original (PDF)](folha_original.pdf)
+[⬅ voltar para o Módulo 09](README.md) · [📄 folha original (PDF)](folha_original.pdf)
 
 Esta é a folha que escrevi à mão com as funções de Python que mais uso, agora digitada. Também incluí algumas **notas ✏️** com detalhes que descobri depois de testar.
 
@@ -28,7 +28,7 @@ Esta é a folha que escrevi à mão com as funções de Python que mais uso, ago
 | `enumerate()` | devolve pares (índice, valor) | `for i, x in enumerate(v):` | |
 | `divmod(a, b)` | devolve quociente e resto da divisão | `divmod(17, 5)` → `(3, 2)` | |
 | `pow(base, exp, mod)` | potência (com resto opcional) | `pow(2, 10)` → `1024` | |
-| `bin()` / `oct()` / `hex()` | inteiro → texto em base 2 / 8 / 16 | `bin(5)` → `'0b101'` | lembra a mudança de base do Módulo 01 |
+| `bin()` / `oct()` / `hex()` | inteiro → texto em base 2 / 8 / 16 | `bin(5)` → `'0b101'` | veja as bases numéricas no Módulo 02 |
 | `hash()` | devolve o valor *hash* de um objeto | `hash("oi")` | |
 | `id()` | devolve a identidade (endereço) de um objeto | `id(v)` | |
 
